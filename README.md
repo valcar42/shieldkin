@@ -14,8 +14,6 @@ Every official ShieldKin page. The same list, as a page: https://valcar42.github
 |---|---|
 | Download, install steps and known problems | https://www.nexusmods.com/skyrimspecialedition/mods/207050 (Nexus Mods, Skyrim Special Edition section, "ShieldKin - Skyrim VR Co-op (Alpha)") |
 | Discord: testers, install help, finding a party | https://discord.gg/cSpeXK6rcV |
-| The alpha trailer | https://youtu.be/0p7fAy4crSY |
-| YouTube: trailers, releases, the making of | https://www.youtube.com/@ShieldKinCoop |
 | Web page | https://valcar42.github.io/shieldkin/ |
 | Roadmap | https://valcar42.github.io/shieldkin/roadmap.html |
 | The server program, the game plugin and this source | [Releases](https://github.com/valcar42/shieldkin/releases) |
