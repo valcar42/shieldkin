@@ -6,12 +6,20 @@ Co-op for Skyrim VR. Two or three players share one world, and one of them runs 
 
 **Alpha.** Act 1 of the main quest is the part that works. It has been played only by test bots on Linux through Proton: no person has played it in a headset yet, and it has not been run on Windows. Testers are wanted.
 
-- Web page and roadmap: https://valcar42.github.io/shieldkin/
-- Discord: https://discord.gg/cSpeXK6rcV
-- Download, install steps and known problems: https://www.nexusmods.com/skyrimspecialedition/mods/207050 , the mod page on Nexus Mods (Skyrim Special Edition section, "ShieldKin - Skyrim VR Co-op (Alpha)").
-- The server program is in this repository's Releases, with the game plugin and this source.
-- What changed in each version: [CHANGELOG.md](CHANGELOG.md).
-- Found a bug or want a feature? Open an issue here: there is a short form for each.
+## Links
+
+Every official ShieldKin page. The same list, as a page: https://valcar42.github.io/shieldkin/links.html
+
+| What | Where |
+|---|---|
+| Download, install steps and known problems | https://www.nexusmods.com/skyrimspecialedition/mods/207050 (Nexus Mods, Skyrim Special Edition section, "ShieldKin - Skyrim VR Co-op (Alpha)") |
+| Discord: testers, install help, finding a party | https://discord.gg/cSpeXK6rcV |
+| YouTube: trailers, releases, the making of | https://www.youtube.com/@ShieldKinCoop |
+| Web page | https://valcar42.github.io/shieldkin/ |
+| Roadmap | https://valcar42.github.io/shieldkin/roadmap.html |
+| The server program, the game plugin and this source | [Releases](https://github.com/valcar42/shieldkin/releases) |
+| Report a bug or ask for a feature | [Open an issue](https://github.com/valcar42/shieldkin/issues/new/choose): there is a short form for each |
+| What changed in each version | [CHANGELOG.md](CHANGELOG.md) |
 
 ## What is in this repository
 
