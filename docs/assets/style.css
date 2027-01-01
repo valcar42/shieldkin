@@ -45,6 +45,9 @@ main{padding-bottom:var(--gap)}
 .btn.main:hover{background:var(--bone);border-color:var(--bone)}
 .alpha{margin-top:var(--gap);background:var(--slate);padding:clamp(20px,3vw,32px)}
 .alpha h2{font-size:clamp(24px,3vw,32px);margin-bottom:10px}
+.alpha h3{font-size:20px;margin:20px 0 8px}
+.alpha ol{list-style:decimal;margin:0;padding-left:1.4em}
+.alpha ol li{margin-top:6px;padding-left:4px}
 
 /* framed pictures, like the poster */
 figure{background:var(--panel);border:2px solid var(--bronze)}
