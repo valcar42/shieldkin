@@ -1,0 +1,123 @@
+{
+"00020571": 3.0,
+"0004E862": 11.333,
+"0004E863": 11.333,
+"0004EFBA": 11.333,
+"000527E8": 6.833,
+"00059355": 3.0,
+"0006C5CE": 3.0,
+"0006EF5C": 3.333,
+"00076108": 3.0,
+"00077961": 3.0,
+"00077972": 3.0,
+"00078EEC": 3.0,
+"0007E2E2": 3.0,
+"00085DDC": 1.0,
+"0008FF6E": 3.0,
+"000914BA": 3.0,
+"000917F7": 3.333,
+"000945B8": 3.333,
+"000986C2": 3.0,
+"000986EC": 3.0,
+"0009D243": 3.333,
+"0009E0EB": 3.333,
+"0009E0EC": 3.333,
+"000A1CB3": 3.333,
+"000A5DD3": 3.333,
+"000A5DD6": 3.333,
+"000A751D": 3.333,
+"000AB5A4": 3.333,
+"000AB5A5": 3.333,
+"000AC776": 3.333,
+"000AC777": 3.333,
+"000AE05A": 3.0,
+"000AE067": 3.0,
+"000B6C26": 3.333,
+"000B6C56": 3.333,
+"000BA636": 3.333,
+"000BA637": 3.333,
+"000BA859": 3.333,
+"000BF8CA": 3.333,
+"000BF945": 3.333,
+"000C22DE": 3.0,
+"000C6BE4": 3.333,
+"000C744B": 3.333,
+"000D0119": 3.333,
+"000DA00D": 3.333,
+"000DD91C": 3.333,
+"000E0F65": 3.0,
+"000F198D": 3.333,
+"000F775B": 3.333,
+"02004509": 3.0,
+"02004539": 3.0,
+"02005F98": 3.333,
+"02005F99": 3.333,
+"0200B1E3": 3.333,
+"0200B1E4": 3.333,
+"0200B21B": 3.333,
+"0200C88F": 3.0,
+"0200D9DB": 3.333,
+"0200DA25": 3.333,
+"02010615": 3.0,
+"02010627": 3.0,
+"04017509": 3.333,
+"0401761D": 3.333,
+"0401786A": 3.333,
+"04017884": 3.333,
+"04017896": 3.333,
+"04017B03": 3.333,
+"04017B0A": 3.333,
+"04017B0C": 3.333,
+"04017B27": 3.333,
+"04017FDF": 3.333,
+"04018FEC": 3.333,
+"040193C2": 3.333,
+"040193C3": 3.333,
+"0401A033": 3.0,
+"0401A059": 3.0,
+"0401A06D": 3.0,
+"0401C7D1": 3.333,
+"0401D702": 3.333,
+"0401DD50": 3.333,
+"0401DD51": 3.333,
+"04025537": 3.0,
+"_bases": {
+"00042EC6": {
+"model": "Dungeons\\Nordic\\Clutter\\RetractableBridge\\NorRetractableBridge01.nif",
+"open_s": 3.333
+},
+"0004E882": {
+"model": "Traps\\LeanToTrap\\LeanToTrap01.nif",
+"open_s": 3.0
+},
+"00068930": {
+"model": "Dungeons\\Nordic\\Doors\\Animated\\TrapDoor\\TrapDoorALT01.nif",
+"open_s": 1.0
+},
+"0006D3A8": {
+"model": "Architecture\\SkyHavenTemple\\RetractableBridge\\SkyHavenRetractableBridge01.nif",
+"open_s": 11.333
+},
+"0009314D": {
+"model": "Dungeons\\Dwemer\\Clutter\\RetractableBridge\\DweRetractableBridge01.nif",
+"open_s": 3.333
+},
+"000BDDC1": {
+"model": "Traps\\DweCollapsingBalcony\\DweCollapsingBalcony01.nif",
+"open_s": 6.833
+},
+"000C7B72": {
+"model": "Clutter\\Statues\\AltarOfMolagBal\\AltarOfMolagBal01.nif",
+"open_s": 0.7
+},
+"000DAE04": {
+"model": "Architecture\\SkyHavenTemple\\RetractableBridge\\SkyHavenRetractableBridge01.nif",
+"open_s": 11.333
+},
+"001051E4": {
+"model": "Dungeons\\Nordic\\Clutter\\RetractableBridge\\NorRetractableBridge01.nif",
+"open_s": 3.333
+}
+},
+"_note": "written by tools/re/activator_settle.py from the game's meshes: seconds a two-state activator takes to open (come down); do not edit"
+}

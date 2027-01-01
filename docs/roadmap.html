@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roadmap: ShieldKin, co-op for Skyrim VR</title>
+<meta name="description" content="What works in ShieldKin today, the known problems, and what comes next.">
+<meta name="theme-color" content="#0E1318">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ShieldKin: co-op for Skyrim VR">
+<meta property="og:description" content="Play the main quest with your friends in Skyrim VR. Free alpha: Act 1, two or three players.">
+<meta property="og:image" content="https://valcar42.github.io/shieldkin/assets/img/share.jpg">
+<meta property="og:url" content="https://valcar42.github.io/shieldkin/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://valcar42.github.io/shieldkin/assets/img/share.jpg">
+<link rel="icon" href="assets/img/shieldkin-icon-small.svg" type="image/svg+xml">
+<link rel="alternate icon" href="assets/img/icon-128.png" type="image/png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="braid"></div>
+<header class="wrap top">
+  <a class="brand" href="index.html"><img src="assets/img/shieldkin-icon.svg" alt="" width="46" height="46">ShieldKin</a>
+  <nav aria-label="Main">
+    <a href="index.html#features">Features</a>
+    <a href="index.html#install">Install</a>
+    <a href="index.html#report">Report a bug</a>
+    <a href="roadmap.html" aria-current="page">Roadmap</a>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+<div class="page-head">
+<h1>Roadmap</h1>
+<p class="updated">Last updated: 31 December 2026. Version 0.1.6, alpha.</p>
+<p class="lead">Where ShieldKin stands today, and what I want to do next. The plans are plans. They have no dates, and they can change.</p>
+</div>
+
+<!-- works_now: START (edit roadmap.json, not this file) -->
+<section id="works-now">
+<h2>What works now</h2>
+<p>Three test bots played all of Act 1 on version 0.1.6, as the seven sittings below. Every sitting passed on the first try, with no crash. Only the first one began from a new game, so this is not one unbroken run. The bots ran on one Linux PC through Proton. No person in a headset has done this yet.</p>
+<table>
+<caption>Played on 31 December 2026, by three test bots</caption>
+<thead><tr><th scope="col">Part of the story</th><th scope="col">Result</th><th scope="col">Time</th></tr></thead>
+<tbody>
+<tr><th scope="row">A new game to Dragonsreach: Helgen, Riverwood, Whiterun</th><td>Passed</td><td>32 min</td></tr>
+<tr><th scope="row">Bleak Falls Barrow and the Dragonstone</th><td>Passed</td><td>21 min</td></tr>
+<tr><th scope="row">The dragon at the Western Watchtower</th><td>Passed</td><td>8 min</td></tr>
+<tr><th scope="row">The road to High Hrothgar</th><td>Passed</td><td>21 min</td></tr>
+<tr><th scope="row">The Greybeards' trials</th><td>Passed</td><td>9 min</td></tr>
+<tr><th scope="row">Ustengrav and the horn</th><td>Passed</td><td>17 min</td></tr>
+<tr><th scope="row">Delphine, the dragon at Kynesgrove, and the horn's return</th><td>Passed</td><td>18 min</td></tr>
+</tbody>
+</table>
+</section>
+<!-- works_now: END -->
+
+<!-- known_problems: START (edit roadmap.json, not this file) -->
+<section id="known-problems">
+<h2>Known problems</h2>
+<ul>
+  <li>On the march from Whiterun to the Western Watchtower, a guard can finish a walk by being placed at the end of it instead of walking there.</li>
+  <li>At Kynesgrove, three soldiers lie by the village for three to four minutes before they move to the burial mound.</li>
+  <li>The frost troll on the way to High Hrothgar can knock down the whole party at once. Everyone gets up together after about four seconds and the fight goes on.</li>
+  <li>Ustengrav's three sprint gates: the test bots usually fail the Whirlwind Sprint dash and get through another way. Nobody knows yet whether a human gets through on the dash in co-op.</li>
+  <li>To see your friends' real armour and weapons, set <code>Loadouts=1</code> under <code>[Experimental]</code> in <code>ShieldKin.ini</code>. It is experimental in this alpha; without it friends appear in a plain stand-in outfit. Weapons in a friend's hands may not show.</li>
+  <li>Lockpicking was last tested on an earlier build; pickpocketing, crafting and shops have not been tested with a party. If one misbehaves, that is a bug: please report it.</li>
+  <li>At some points in the story, a player who falls behind the party for 45 seconds is moved to it.</li>
+  <li>The server uses 4.4 to 5 GB of memory when players are far apart.</li>
+  <li>If the game refuses your password, the game shows nothing. The reason is in <code>ShieldKin.log</code>.</li>
+</ul>
+</section>
+<!-- known_problems: END -->
+
+<!-- in_progress: START (edit roadmap.json, not this file) -->
+<section id="in-progress">
+<h2>In progress</h2>
+<dl class="plan">
+  <div><dt>First test by a person in a headset</dt><dd>Only bots have played it so far. This is where I need you.</dd></div>
+  <div><dt>First run on Windows</dt><dd>Nobody has tried it yet. If you do, tell me how far you got.</dd></div>
+  <div><dt>Testing the minigames with a party</dt><dd>Lockpicking again on this version, then pickpocketing, crafting and shops.</dd></div>
+  <div><dt>Fixes for the known problems</dt><dd>The list above, plus whatever the first testers find.</dd></div>
+  <div><dt>A trailer</dt><dd>Real captures of the game, with an AI voice for the narration.</dd></div>
+</dl>
+</section>
+<!-- in_progress: END -->
+
+<!-- next: START (edit roadmap.json, not this file) -->
+<section id="next">
+<h2>Next</h2>
+<dl class="plan">
+  <div><dt>Friends' real armour without a setting</dt><dd>It is experimental in this alpha. It needs more testing first.</dd></div>
+  <div><dt>Act 2 of the main quest</dt><dd>Act 1 has to hold up with real people first.</dd></div>
+  <div><dt>Act 3 of the main quest</dt><dd>After Act 2.</dd></div>
+</dl>
+</section>
+<!-- next: END -->
+
+<!-- later: START (edit roadmap.json, not this file) -->
+<section id="later">
+<h2>Later</h2>
+<dl class="plan">
+  <div><dt>Flat Skyrim and VR players together</dt><dd>Skyrim Special Edition players in the same party as VR players. Not started.</dd></div>
+  <div><dt>Achievements in co-op</dt><dd>If you would have earned it playing alone, you earn it with your friends, and ShieldKin shows it. Not started.</dd></div>
+</dl>
+</section>
+<!-- later: END -->
+
+<section id="help">
+<h2>Help me move this along</h2>
+<p>Play it, break it, and tell me what happened. If something you want is missing here, ask for it.</p>
+<div class="buttons">
+<a class="btn main" href="https://github.com/valcar42/shieldkin/issues/new/choose">Report a bug or ask for a feature</a>
+<a class="btn" href="https://discord.gg/cSpeXK6rcV">Join the Discord</a>
+</div>
+</section>
+</main>
+
+<div class="braid"></div>
+<footer class="wrap foot">
+  <p>ShieldKin, by valcar42. Not affiliated with or endorsed by Bethesda. Skyrim is a trademark of Bethesda Softworks. You need your own copy of Skyrim VR.</p>
+  <p>Fonts: <a href="assets/fonts/Cinzel-OFL.txt">Cinzel</a> and <a href="assets/fonts/Jost-OFL.txt">Jost</a>, SIL Open Font License.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[package]
+name = "sk-gym"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "ShieldKin's model gym: Interaction Gym scenes run headless against the deterministic server sim (sk-sim) with headless bot clients (docs/design/replication.md section 1d)"
+publish = false
+
+[dependencies]
+sk-sim = { path = "../sk-sim" }
+# the server's Papyrus runtime (VM, quest model): the gym runs the same code as the live server
+sk-papyrus = { path = "../sk-papyrus" }

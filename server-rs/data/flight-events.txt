@@ -1,0 +1,8 @@
+# (r1029) What the dragon's flight graph sends in a landing on a perch (docs/re/SCRIPT-EVENTS.md 2). Read from the PC's
+# Skyrim - Animations.bsa, meshes\actors\dragon\behaviors\dragonbehavior.hkx, by r969 (out/reports/r969/triggers.txt and states.txt).
+# PERCH <furniture base, * any other> <approach clip s> <touch-down clip s> [<event>@<s into the touch-down>]...
+# 0001E595 the tower perch: idle FlyStopPerchTower 000EF994 asks for it; MTLand45Approach.HKX ended by BeginLand, then
+# CLIP_Land_Perch_Tower_Touchdown on MTLandVertical_Tower.HKX. The word wall's and the rock's touch-downs (MTLandVertical_WordWall,
+# MTLandVertical_RockL02) have the same lengths and no event but PerchLandEnd (ST_Land -> ST_Perch), which each has 0.001 s before its end.
+PERCH 0001E595 3.33333 1.33333 TowerLandImpact@0.399 PerchLandEnd@1.33233
+PERCH * 3.33333 1.33333 PerchLandEnd@1.33233

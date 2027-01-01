@@ -1,0 +1,34 @@
+# The lock-down's remaining debt for story stages (strict.rs guard 1, SK_STRICT_STORY; the owner's decision 2026-12-07).
+#
+# A game's stage report of a main-quest (MQ*), MS13 or WE*/WI* quest is refused at once, EXCEPT the (quest, stage) rows below: the
+# stages the server cannot yet set by its own rule. A game's report of a listed stage is still accepted (through the story gate's
+# grace, as before the lock-down) and logged every time: `strict: EXCEPTION story <EDID> <stage> from #N: <setter> [<package>]`.
+# The server prints the count at start-up: `strict: story exceptions: N stages`.
+#
+# This list only shrinks. A row is deleted, test first, when the server sets the stage by its own rule; tests/strict_story_exceptions.rs
+# fails a row whose stage the server's own tables already set, a duplicate, or an unknown quest/stage, and the leg replays
+# (mq_legs_0_13 `pinned`) fail a listed stage the server reaches itself.
+#
+# Removed (r444): MQ101DragonAttack 25, 120, 164, 190, 192: Helgen's trigger boxes 0010908A, 000CD6AC/000ED5FC, 000D9624, 000E151B,
+# 0010D966 set them in their OnTriggerEnter, and the server runs those boxes from its own player poses (storytrig.rs; partygate.rs).
+#
+# Removed (r462): MQ101 290, MQ102A 80, MQ102A 100, MQ104 180, MQ203 240: no real game sets them (290 nothing in the data;
+# the others only the debug skip starts' stage-1 fragments: MQ102 1, CW02A 1, MQ105 1, MQ301 1, MQ302 1), so no game reports them.
+# They were rows only because the mq-run path (from the headless chain's numeric-order ledger) listed them and the leg replay fed
+# them; the path now holds only stages a real game sets (tools/linux/gym/mqrun.py build_path, out/reports/path-audit-1207.md).
+#
+# Removed (r885): MQ103 8, MQ103 10, MQ105 10: MQ102 150 / 160's and MQ104 150's (QF_MQ104B_0002610C) fragments set them on the other quest; a seeded
+# campaign restores those stages done without their fragments, and the restore now marks the stages they set on another quest done
+# (story.rs `done_stage_set_stages`, SK_SEED_FRAGMENT_SETSTAGES; tests/r885_report_grace_rows.rs).
+#
+# Removed (r885): MS13 6, MS13 7: not the Riverwood Trader (the old rows' guess): MS13's aliases 12 / 13 (defaultSetStageAliasScript,
+# OnTriggerEnter) are forced to MS13ArvelShout01Trigger 0003BC7A / 02Trigger 0003BC79 in Bleak Falls Barrow, volumes the server holds
+# and runs (Story::trigger_volumes, alias-forced, r591); tests/r885_report_grace_rows.rs.
+#
+# Removed (r885): MQ102A 35: MQ102PlayerScript.OnLocationChange (MQ102A's player alias) sets it when akNewLoc is Riverwood 00013163 and
+# 35 is not done (the pex; the old row's Windhelm/Solitude was wrong), which the server runs from the party's poses
+# (tests/mq_location_setters.rs mq102a_35_is_the_servers_on_reaching_riverwood); the other setter, MQ102QuestScript.OnUpdateGameTime 24
+# game hours after MQ102A 20, is armed at a seeded load from the saves' registrations (SK_SEED_SAVE_TIMERS, round 181).
+#
+# Columns (tab-separated): EDID, stage, what in the engine sets it, the work package that removes the row.
+MQ204	110	Fire Breath on Odahviing before his scene's 120; while he flies in, the voice has no place for him (alias_places, round 187)	WP-MQ204-VOICE: the server's voice places a flying actor

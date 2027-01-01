@@ -1,0 +1,16 @@
+[package]
+name = "sk-train"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "ShieldKin's training sim: batched vectorised bot-player episodes on the deterministic sim (sk-sim), behind a C ABI for tools/train (docs/design/replication.md section 1d (b))"
+publish = false
+
+[lib]
+# cdylib for Python (ctypes, tools/train/sksim_env.py); rlib for the tests and the bench binary
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+sk-sim = { path = "../sk-sim" }
+# the touch rays query sk-sim's own static world (phys.rs Statics): the same Rapier, the same features
+rapier3d = { version = "0.36", default-features = false, features = ["dim3", "f32", "std", "enhanced-determinism"] }

@@ -1,0 +1,141 @@
+# tools/re/npc_swings.py (its docstring has the format): seconds a blow, by race and weapon class
+S 00000D53 DraugrRace 1hm 1.458 2.044 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 00000D53 DraugrRace 2hm 2.551 2.331 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 00000D53 DraugrRace gs 1.662 2.484 attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 00000D53 DraugrRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 00012E82 DragonRace any 2.625 - attackStartBite=3.000/1 attackStartBiteLeft=3.000/1 attackStartBiteRight=3.000/1 attackStartTail=2.667/1 attackStartTailLeft=2.667/1 attackStartTailRight=2.667/1 attackStartWingLeft=2.000/1 attackStartWingRight=2.000/1
+S 000131E7 BearBrownRace any 0.820 1.669 attackStart_Attack1=0.930/1 attackStart_Attack2=0.928/1 attackStart_AttackLeft1=0.765/1 attackStart_AttackRight1=0.767/1 attackStart_ForwardPower=1.194/1 attackStart_ForwardPowerShort=0.600/1 attackStart_StandingPower=2.966/1
+S 000131E8 BearBlackRace any 1.202 0.897 attackStart_Attack1=0.930/1 attackStart_Attack2=0.928/1 attackStart_AttackLeft1=0.765/1 attackStart_AttackRight1=0.767/1 attackStart_ForwardPower=1.194/1 attackStart_ForwardPowerShort=0.600/1 attackStart_StandingPower=2.966/1
+S 000131E9 BearSnowRace any 1.202 0.897 attackStart_Attack1=0.930/1 attackStart_Attack2=0.928/1 attackStart_AttackLeft1=0.765/1 attackStart_AttackRight1=0.767/1 attackStart_ForwardPower=1.194/1 attackStart_ForwardPowerShort=0.600/1 attackStart_StandingPower=2.966/1
+S 000131EB ChaurusRace any 1.167 1.083 AttackStartLungeBite=2.166/2 AttackStart_ComboChop=2.167/2 AttackStart_LBite4=1.167/1 AttackStart_LeftChop=1.167/1 AttackStart_LeftSide=1.167/1 AttackStart_RBite3=1.167/1 AttackStart_RightChop=1.167/1 AttackStart_RightSide=1.167/1 attackStart_Bite1=1.167/1
+S 000131ED ElkRace any 0.865 - attackStart_Attack1=1.730/2
+S 000131EE DogRace any 1.188 - attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_SkeeverLungeLong=1.496/1 attackStart_SkeeverLungeShort=1.067/1
+S 000131F1 DwarvenCenturionRace any 1.962 2.458 attackStartBack=1.865/1 attackStartForwardPowerLeft=2.593/1 attackStartForwardPowerRight=2.593/1 attackStartForwardPowerRushLeft=2.325/1 attackStartForwardPowerRushRight=2.323/1 attackStartLeft=2.329/1 attackStartRight=2.325/1 attackStartStab=1.327/1
+S 000131F2 DwarvenSphereRace any 1.163 1.161 attackStartBackSlash=1.328/1 attackStartChop=0.997/1 attackStartForwardPowerChop=1.161/1 attackStartForwardPowerStab=1.161/1 attackStartSlash=1.165/1 attackStartStab=1.162/1
+S 000131F3 DwarvenSpiderRace any 0.666 0.850 AttackStartLungeBite=1.700/2 AttackStart_LeftState=1.333/2 AttackStart_RightState=1.333/2
+S 000131F4 FalmerRace any 1.200 - attackStartAttack1=1.000/1 attackStartAttack2=1.133/1 attackStartAttack3=1.133/1 attackStartAttack4=1.267/1 attackStartH2HAttack1=1.467/1
+S 000131F5 AtronachFlameRace any 1.454 - attackStart_L1=1.194/1 attackStart_PowerAttackForward1=1.933/1 attackStart_PowerAttackForward2=1.867/1 attackStart_R1=1.267/1
+S 000131F6 AtronachFrostRace any 1.639 - attackStart_Attack_L1=2.000/1 attackStart_Attack_R1=1.567/1
+S 000131F8 FrostbiteSpiderRace any 1.215 1.337 AttackStartLungeBite=2.200/1 AttackStart_ComboChop=1.667/2 AttackStart_LeftChop=1.167/1 AttackStart_RightChop=1.167/1 attackStart_Bite1=1.167/1 attackStart_Bite2=1.500/1
+S 000131FA GoatRace any 1.164 1.164 attackStart_Attack1=1.164/1 attackStart_ForwardPower=1.494/2 attackStart_StandingPower=1.999/1
+S 000131FB HagravenRace any 1.967 - attackStart_L=1.967/1 attackStart_R=1.967/1
+S 000131FC HorkerRace any 1.111 1.000 attackStart_AttackLeft1=1.165/1 attackStart_AttackRight1=1.167/1 attackStart_ForwardPowerShort=1.000/1 attackStart_HorkerSwim=1.067/1
+S 000131FD HorseRace any 1.877 - attackStart_Attack1=2.430/1 attackStart_Attack2=1.325/1
+S 000131FE IceWraithRace any 2.717 - attackStart_AttackLtoR=2.717/1 attackStart_AttackRtoL=2.717/1
+S 000131FF MammothRace any 1.887 1.913 attackStart_Attack1=2.330/1 attackStart_Attack2=2.328/1 attackStart_AttackLeft1=1.665/1 attackStart_AttackRight1=1.667/1 attackStart_ForwardPower=1.494/1 attackStart_StandingPower=2.332/1
+S 00013200 SabreCatRace any 1.262 1.073 attackStart_Attack1=1.830/1 attackStart_AttackLeft1=2.665/2 attackStart_AttackLeft2=2.665/2 attackStart_AttackRight2=2.163/2 attackStart_ForwardPower=0.994/1 attackStart_ForwardPowerShort=1.000/1
+S 00013201 SkeeverRace any 1.122 1.527 attackStart_Attack1=1.064/1 attackStart_ForwardPower=1.527/1 attackStart_SkeeverLungeMedium=1.197/1 attackStart_SkeeverLungeShort=1.067/1
+S 00013202 SabreCatSnowyRace any 1.262 1.073 attackStart_Attack1=1.830/1 attackStart_AttackLeft1=2.665/2 attackStart_AttackLeft2=2.665/2 attackStart_AttackRight2=2.163/2 attackStart_ForwardPower=0.994/1 attackStart_ForwardPowerShort=1.000/1
+S 00013203 SlaughterfishRace any 1.167 - AttackStart_LCross=1.167/1 AttackStart_LSlash=1.167/1 AttackStart_RCorss=1.167/1 AttackStart_RUppercut=1.167/1
+S 00013204 SprigganRace any 1.288 1.998 attackStart_L1=1.300/1 attackStart_PowerAttackForward=1.998/1 attackStart_PowerAttackForwardShort=1.430/1 attackStart_R1=1.133/1
+S 00013208 WispRace any 1.496 1.333 attackStart_Attack1=1.500/1 attackStart_Attack2=1.491/1 attackStart_TouchPush=1.333/1
+S 00013209 WitchlightRace any 1.000 - attackStart_Attack1=1.000/1
+S 0001320A WolfRace any 0.864 1.216 attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_ForwardPowerShort=1.067/1 attackStart_StandingPower=1.332/1
+S 0004E507 FrostbiteSpiderRaceGiant any 1.167 1.169 AttackStartLungeBite=2.200/1 AttackStart_ComboChop=1.667/2 AttackStart_LeftChop=1.167/1 AttackStart_RightChop=1.167/1 attackStart_Bite1=1.167/1 attackStart_Bite2=1.500/1
+S 0004E785 CowRace any 1.163 1.313 attackStart_Attack1=1.164/1 attackStart_Attack2=1.162/1 attackStart_ForwardPower=1.661/1 attackStart_StandingPower=0.999/1
+S 00053477 FrostbiteSpiderRaceLarge any 1.167 1.336 AttackStartLungeBite=2.200/1 AttackStart_ComboChop=1.667/2 AttackStart_LeftChop=1.167/1 AttackStart_RightChop=1.167/1 attackStart_Bite1=1.167/1 attackStart_Bite2=1.500/1
+S 0006FC4A GoatDomesticsRace any 1.164 1.164 attackStart_Attack1=1.164/1 attackStart_ForwardPower=1.494/2 attackStart_StandingPower=1.999/1
+S 0009AA3C SwarmRace any 1.000 - attackStart_Attack1=1.000/1
+S 0009AA44 SprigganSwarmRace any 1.000 - attackStart_Attack1=1.000/1
+S 000A5601 ChaurusReaperRace any 1.167 1.083 AttackStartLungeBite=2.166/2 AttackStart_ComboChop=2.167/2 AttackStart_LBite4=1.167/1 AttackStart_LeftChop=1.167/1 AttackStart_LeftSide=1.167/1 AttackStart_RBite3=1.167/1 AttackStart_RightChop=1.167/1 AttackStart_RightSide=1.167/1 attackStart_Bite1=1.167/1
+S 000B6F95 MagicAnomalyRace any 2.717 - attackStart_AttackLtoR=2.717/1 attackStart_AttackRtoL=2.717/1
+S 000B7998 SkeletonRace 1hm 1.421 2.049 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 000B7998 SkeletonRace 2hm 2.551 2.248 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 000B7998 SkeletonRace gs 1.990 - attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 000B7998 SkeletonRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 000B9FD7 RigidSkeletonRace 1hm 1.691 - attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 000B9FD7 RigidSkeletonRace 2hm 2.276 - attackStart2HMForwardPowerChop=2.496/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 000B9FD7 RigidSkeletonRace gs 1.662 - attackStartGSBackSlash=1.992/1 attackStartGSX2=2.993/2
+S 000B9FD7 RigidSkeletonRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 000BA545 MudcrabRace any 0.800 0.750 AttackStart_ComboChop=1.500/2 AttackStart_LSide=1.500/2 AttackStart_LeftChop=0.933/1 AttackStart_RSide=1.500/2 AttackStart_RightChop=0.933/1
+S 000C3EDF SkeeverWhiteRace any 1.122 1.527 attackStart_Attack1=1.064/1 attackStart_ForwardPower=1.527/1 attackStart_SkeeverLungeMedium=1.197/1 attackStart_SkeeverLungeShort=1.067/1
+S 000CD657 DA03BarbasDogRace any 1.188 - attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_SkeeverLungeLong=1.496/1 attackStart_SkeeverLungeShort=1.067/1
+S 000CDD84 WerewolfBeastRace any 0.667 0.788 AttackStartLeftRunningPower=0.833/1 AttackStartLeftSide=0.667/1 AttackStartRightRunningPower=0.833/1 AttackStartRightSide=0.667/1 attackStartRightPower=0.697/1
+S 000CF89B DeerRace any 0.865 - attackStart_Attack1=1.730/2
+S 000DE505 CartHorseRace any 1.877 - attackStart_Attack1=2.430/1 attackStart_Attack2=1.325/1
+S 000E7713 AlduinRace any 2.625 - attackStartBite=3.000/1 attackStartBiteLeft=3.000/1 attackStartBiteRight=3.000/1 attackStartTail=2.667/1 attackStartTailLeft=2.667/1 attackStartTailRight=2.667/1 attackStartWingLeft=2.000/1 attackStartWingRight=2.000/1
+S 000EB872 SkeletonNecroRace 1hm 1.421 2.049 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 000EB872 SkeletonNecroRace 2hm 2.551 2.248 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 000EB872 SkeletonNecroRace gs 1.990 - attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 000EB872 SkeletonNecroRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 000F1182 WispShadeRace any 1.496 1.333 attackStart_Attack1=1.500/1 attackStart_Attack2=1.491/1 attackStart_TouchPush=1.333/1
+S 000F1AC4 DogCompanionRace any 1.188 - attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_SkeeverLungeLong=1.496/1 attackStart_SkeeverLungeShort=1.067/1
+S 000F3903 SprigganMatronRace any 1.288 1.998 attackStart_L1=1.300/1 attackStart_PowerAttackForward=1.998/1 attackStart_PowerAttackForwardShort=1.430/1 attackStart_R1=1.133/1
+S 000F71DC DraugrMagicRace 1hm 1.458 1.995 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 000F71DC DraugrMagicRace 2hm 2.551 2.331 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 000F71DC DraugrMagicRace gs 1.990 - attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 000F71DC DraugrMagicRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 000F905F MG07DogRace any 1.188 - attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_SkeeverLungeLong=1.496/1 attackStart_SkeeverLungeShort=1.067/1
+S 00104F45 WhiteStagRace any 0.865 - attackStart_Attack1=1.730/2
+S 001052A3 UndeadDragonRace any 2.625 - attackStartBite=3.000/1 attackStartBiteLeft=3.000/1 attackStartBiteRight=3.000/1 attackStartTail=2.667/1 attackStartTailLeft=2.667/1 attackStartTailRight=2.667/1 attackStartWingLeft=2.000/1 attackStartWingRight=2.000/1
+S 00106C10 C06WolfSpiritRace any 0.864 1.216 attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_ForwardPowerShort=1.067/1 attackStart_StandingPower=1.332/1
+S 00109C7C FoxRace any 0.864 1.216 attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_ForwardPowerShort=1.067/1 attackStart_StandingPower=1.332/1
+S 020023E2 SkeletonArmorRace 1hm 1.458 2.044 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 020023E2 SkeletonArmorRace 2hm 2.551 2.331 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 020023E2 SkeletonArmorRace gs 1.662 2.484 attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 020023E2 SkeletonArmorRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 02002AE0 DLC1SoulCairnSoulWispRace any 1.000 - attackStart_Attack1=1.000/1
+S 02003D01 DLC1HuskyArmoredCompanionRace any 1.189 - attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_SkeeverLungeLong=1.496/1 attackStart_SkeeverLungeShort=1.067/1
+S 02003D02 DLC1DeathHoundCompanionRace any 1.189 - attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_SkeeverLungeLong=1.496/1 attackStart_SkeeverLungeShort=1.067/1
+S 020051FB DLC1ChaurusHunterRace any 0.750 - attackStart_AttackLtoR=0.750/1 attackStart_AttackRtoL=0.750/1
+S 02006AFA DLC1SoulCairnSkeletonNecroRace 1hm 1.421 2.049 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 02006AFA DLC1SoulCairnSkeletonNecroRace 2hm 2.551 2.248 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 02006AFA DLC1SoulCairnSkeletonNecroRace gs 1.990 - attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 02006AFA DLC1SoulCairnSkeletonNecroRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 02007AF3 DLC1SoulCairnKeeperRace 1hm 1.458 2.044 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 02007AF3 DLC1SoulCairnKeeperRace 2hm 2.551 2.331 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 02007AF3 DLC1SoulCairnKeeperRace gs 1.662 2.484 attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 02007AF3 DLC1SoulCairnKeeperRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 0200894D DLC1SoulCairnSkeletonArmorRace 1hm 1.458 2.044 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 0200894D DLC1SoulCairnSkeletonArmorRace 2hm 2.551 2.331 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 0200894D DLC1SoulCairnSkeletonArmorRace gs 1.662 2.484 attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 0200894D DLC1SoulCairnSkeletonArmorRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 0200A2C6 DLC1GargoyleRace any 1.382 - attackStart_attackL=1.333/1 attackStart_attackR=1.432/1
+S 0200A94B DLC01SoulCairnBonemanRace 1hm 1.421 2.049 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 0200A94B DLC01SoulCairnBonemanRace 2hm 2.551 2.248 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 0200A94B DLC01SoulCairnBonemanRace gs 1.990 - attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 0200A94B DLC01SoulCairnBonemanRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 0200C5F0 DLC1DeathHoundRace any 1.189 - attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_SkeeverLungeLong=1.496/1 attackStart_SkeeverLungeShort=1.067/1
+S 0200D0B2 DLC1DeerGlowRace any 0.865 - attackStart_Attack1=1.730/2
+S 0200D0B6 DLC1SabreCatGlowRace any 1.262 1.073 attackStart_Attack1=1.830/1 attackStart_AttackLeft1=2.665/2 attackStart_AttackLeft2=2.665/2 attackStart_AttackRight2=2.163/2 attackStart_ForwardPower=0.994/1 attackStart_ForwardPowerShort=1.000/1
+S 02010D00 DLC1GargoyleVariantBossRace any 1.382 - attackStart_attackL=1.333/1 attackStart_attackR=1.432/1
+S 020117DE DLC1UndeadDragonRace any 2.625 - attackStartBite=3.000/1 attackStartBiteLeft=3.000/1 attackStartBiteRight=3.000/1 attackStartTail=2.667/1 attackStartTailLeft=2.667/1 attackStartTailRight=2.667/1 attackStartWingLeft=2.000/1 attackStartWingRight=2.000/1
+S 020122B7 DLC1HuskyBareCompanionRace any 1.189 - attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_SkeeverLungeLong=1.496/1 attackStart_SkeeverLungeShort=1.067/1
+S 02013B77 SprigganEarthMotherRace any 1.288 1.998 attackStart_L1=1.300/1 attackStart_PowerAttackForward=1.998/1 attackStart_PowerAttackForwardShort=1.430/1 attackStart_R1=1.133/1
+S 02015136 DLC1_BF_ChaurusRace any 1.167 1.083 AttackStartLungeBite=2.166/2 AttackStart_ComboChop=2.167/2 AttackStart_LBite4=1.167/1 AttackStart_LeftChop=1.167/1 AttackStart_LeftSide=1.167/1 AttackStart_RBite3=1.167/1 AttackStart_RightChop=1.167/1 AttackStart_RightSide=1.167/1 attackStart_Bite1=1.167/1
+S 02015C34 DLC1LD_ForgemasterRace any 1.962 2.458 attackStartBack=1.865/1 attackStartForwardPowerLeft=2.593/1 attackStartForwardPowerRight=2.593/1 attackStartForwardPowerRushLeft=2.325/1 attackStartForwardPowerRushRight=2.323/1 attackStartLeft=2.329/1 attackStartRight=2.325/1 attackStartStab=1.327/1
+S 02018B33 DLC1HuskyArmoredRace any 1.189 - attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_SkeeverLungeLong=1.496/1 attackStart_SkeeverLungeShort=1.067/1
+S 02018B36 DLC1HuskyBareRace any 1.189 - attackStart_Attack1=0.864/1 attackStart_ForwardPower=1.327/1 attackStart_SkeeverLungeLong=1.496/1 attackStart_SkeeverLungeShort=1.067/1
+S 02019D86 DLC1GargoyleVariantGreenRace any 1.382 - attackStart_attackL=1.333/1 attackStart_attackR=1.432/1
+S 02019FD3 DLC1BlackSkeletonRace 1hm 1.421 2.049 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 02019FD3 DLC1BlackSkeletonRace 2hm 2.551 2.248 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 02019FD3 DLC1BlackSkeletonRace gs 1.990 - attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 02019FD3 DLC1BlackSkeletonRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 0201AACC FalmerFrozenVampRace any 1.200 - attackStartAttack1=1.000/1 attackStartAttack2=1.133/1 attackStartAttack3=1.133/1 attackStartAttack4=1.267/1 attackStartH2HAttack1=1.467/1
+S 04014449 DLC2ExpSpiderBaseRace any 1.215 1.337 AttackStartLungeBite=2.200/1 AttackStart_ComboChop=1.667/2 AttackStart_LeftChop=1.167/1 AttackStart_RightChop=1.167/1 attackStart_Bite1=1.167/1 attackStart_Bite2=1.500/1
+S 040179CF DLC2MountedRieklingRace any 1.265 1.083 attackStart_AttackLeft1=1.265/1 attackStart_ForwardPowerLarge=1.332/1 attackStart_ForwardPowerShort=0.967/1 attackStart_StandingPower=2.032/2
+S 0401B637 DLC2AshSpawnRace 1hm 1.458 2.044 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 0401B637 DLC2AshSpawnRace 2hm 2.551 2.331 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 0401B637 DLC2AshSpawnRace gs 1.662 2.484 attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 0401B637 DLC2AshSpawnRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 0401B644 DLC2SprigganBurntRace any 1.288 1.998 attackStart_L1=1.300/1 attackStart_PowerAttackForward=1.998/1 attackStart_PowerAttackForwardShort=1.430/1 attackStart_R1=1.133/1
+S 0401B647 DLC2MudcrabSolstheimRace any 0.800 0.750 AttackStart_ComboChop=1.500/2 AttackStart_LSide=1.500/2 AttackStart_LeftChop=0.933/1 AttackStart_RSide=1.500/2 AttackStart_RightChop=0.933/1
+S 0401B658 DLC2AshHopperRace any 0.930 0.927 attackStart_Attack1=0.897/1 attackStart_Attack2=0.933/1 attackStart_AttackLeft1=0.931/1 attackStart_AttackRight1=0.930/1 attackStart_ForwardPower=0.927/1 attackStart_ForwardPowerShort=0.933/1 attackStart_StandingPower=0.932/1
+S 0401E17B DLC2WerebearBeastRace any 0.667 0.788 AttackStartLeftRunningPower=0.833/1 AttackStartLeftSide=0.667/1 AttackStartRightRunningPower=0.833/1 AttackStartRightSide=0.667/1 attackStartRightPower=0.697/1
+S 0401F98F dlc2SpectralDragonRace any 2.717 - attackStart_AttackLtoR=2.717/1 attackStart_AttackRtoL=2.717/1
+S 04024038 DLC2BoarRace any 1.265 1.083 attackStart_AttackLeft1=1.265/1 attackStart_ForwardPowerLarge=1.332/1 attackStart_ForwardPowerShort=0.967/1 attackStart_StandingPower=2.032/2
+S 04027483 DLC2ExpSpiderPackmuleRace any 1.215 1.337 AttackStartLungeBite=2.200/1 AttackStart_ComboChop=1.667/2 AttackStart_LeftChop=1.167/1 AttackStart_RightChop=1.167/1 attackStart_Bite1=1.167/1 attackStart_Bite2=1.500/1
+S 04029EE7 DLC2dunKarstaagIceWraithRace any 2.717 - attackStart_AttackLtoR=2.717/1 attackStart_AttackRtoL=2.717/1
+S 04029EFC DLC2dunInstrumentsRace any 1.000 - attackStart_Attack1=1.000/1
+S 0402A6FD DLC2HulkingDraugrRace 1hm 1.458 2.044 attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 0402A6FD DLC2HulkingDraugrRace 2hm 2.551 2.331 attackStart2HMBackSwipe=1.993/1 attackStart2HMForwardPowerChop=2.496/1 attackStart2HMForwardSwipe=3.327/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 0402A6FD DLC2HulkingDraugrRace gs 1.662 2.484 attackStartGSBackSlash=1.992/1 attackStartGSChop=2.660/1 attackStartGSForwardPowerB=2.307/1 attackStartGSX2=2.993/2
+S 0402A6FD DLC2HulkingDraugrRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+S 0402C88B DragonBlackRace any 2.625 - attackStartBite=3.000/1 attackStartBiteLeft=3.000/1 attackStartBiteRight=3.000/1 attackStartTail=2.667/1 attackStartTailLeft=2.667/1 attackStartTailRight=2.667/1 attackStartWingLeft=2.000/1 attackStartWingRight=2.000/1
+S 0402C88C DLC2DragonBlackRace any 2.625 - attackStartBite=3.000/1 attackStartBiteLeft=3.000/1 attackStartBiteRight=3.000/1 attackStartTail=2.667/1 attackStartTailLeft=2.667/1 attackStartTailRight=2.667/1 attackStartWingLeft=2.000/1 attackStartWingRight=2.000/1
+S 0403C35F DLC2FakeCoffinRace any 1.265 1.083 attackStart_AttackLeft1=1.265/1 attackStart_ForwardPowerLarge=1.332/1 attackStart_ForwardPowerShort=0.967/1 attackStart_StandingPower=2.032/2
+S 0403CECB DLC2RigidSkeletonRace 1hm 1.691 - attackStart1HMBackSlash=1.664/1 attackStart1HMForwardPower=1.995/1 attackStart1HMPowerChop=2.658/1 attackStart1HMPowerSlash=1.495/1 attackStart1HMSwipe=1.694/1 attackStart1HMX2=2.328/2
+S 0403CECB DLC2RigidSkeletonRace 2hm 2.276 - attackStart2HMForwardPowerChop=2.496/1 attackStart2HMPowerChop=2.000/1 attackStart2HMSlash=2.333/1
+S 0403CECB DLC2RigidSkeletonRace gs 1.662 - attackStartGSBackSlash=1.992/1 attackStartGSX2=2.993/2
+S 0403CECB DLC2RigidSkeletonRace h2h 1.495 - AttackStartH2HLeft=1.496/1 AttackStartH2HRight=1.494/1
+G 0001359D 00013987 0001398F 00013997 0001399F 000139A7 000139AF 000139B7 00017009 00017288 0001CD24 0001CD27 0001CD2C 0001CD2E 0001CD2F 0001CD30 0001CD37 0001CD4D 0001CD50 0001CD61 0001CD82 0001CD84 0001CD8A 0001CD8C 0001CD9E 0001CDC2 0001CDC8 0001CDCA 0001CDCB 0001CDCC 0001CDCD 0001CDD7 0001CDF9 0001CE57 0001CE58 0001CE65 0001CE81 0001CE82 0001CE99 0001CE9B 0001CE9C 0001CEC0 0001CEC1 0001CEC2 0001CEC3 0001CEC7 0001CECB 0001CECD 0001CFBA 00020041 0002004F 000200A6 0002015B 00020161 00020162 000236A5 00028D5E 00028D5F 00028D60 00028D61 00028D62 00028D63 00028D64 00028D65 00028D66 00028D67 00028D68 00028D69 00028D6A 00028D6B 00028D6C 00028D6D 00028D6E 00028D6F 00028D70 00028D71 00028D72 00028D73 00028D74 00028D75 00028D76 00028D77 00028D78 00028D7A 00028D7B 00028D7C 00028D80 00028D81 00028D82 00028D83 00028D84 00028D88 00028D8D 00028D92 00028DE0 000461DA 0004A38F 0005BF09 0005BF0A 0005BF0B 0005BF13 0006A0B8 0006B95D 0006B95F 000896AF 000896B6 000896B7 000896C0 000896C1 000896C2 000896CC 000896CD 000896CE 000896D8 000896D9 000896DA 000896ED 000896EE 000896EF 000896F6 000896F7 000896F8 00089702 00089703 00089704 0008970E 0008970F 00089710 000946FC 0009F25E 000A3115 000A698A 000A698B 000A698C 000A698D 000A698E 000A698F 000A6990 000A6991 000A6992 000A6993 000A6994 000A6995 000A6996 000A6997 000A6998 000A6999 000A699A 000A699B 000A699C 000A699D 000A699E 000A699F 000A69A0 000A69A1 000AA146 000AA147 000AA148 000AA149 000AA14A 000AA14B 000AA14C 000AA14D 000AA14E 000AA14F 000AA150 000AA151 000AA152 000AA153 000AA154 000AA178 000AA179 000AA17A 000AA17B 000AA17C 000AA17D 000AA17E 000AA17F 000AA180 000AA181 000AA182 000AA183 000AA184 000AA185 000AA186 000AA187 000AA188 000AA189 000ACBE4 000ACBE5 000ACBE6 000ACBE7 000ACBE8 000ACBE9 000ACBEA 000ACBEB 000ACBEC 000ACBEE 000ACBEF 000ACBF0 000ACBF1 000ACBF2 000ACBF3 000ACBF4 000ACBF5 000ACBF6 000ACBF7 000ACBF8 000ACBF9 000ACBFB 000ACBFC 000ACBFD 000ACBFE 000ACBFF 000ACC00 000ACC01 000ACC02 000ACC03 000ACC04 000ACC05 000ACC06 000BE1A5 000BE1A6 000BE1A7 000BE1A8 000BE1A9 000BE1AA 000BE1AB 000BE1AC 000BE1AD 000BE1AE 000BE1AF 000BE1B0 000BE1B1 000BE1B2 000BE1B3 000BE1B4 000BE1B5 000BE1B6 000BE1B7 000BE1B8 000BE1B9 000BE1BA 000BE1BB 000BE1BC 000BE1BD 000BE1BE 000BE1BF 000BE1C0 000BE1C1 000BE1C2 000BE1C3 000BE1C4 000BE1C5 000BE1C6 000BE1C7 000BE1C8 000BE1C9 000BEF0B 000BEF0C 000BEF0D 000BEF0E 000BEF0F 000BEF10 000BEF11 000BEF12 000BEF13 000BEF14 000BEF15 000BEF16 000BEF17 000BEF18 000BEF19 000BEF1A 000BEF1B 000BEF1C 000BEF1D 000BEF1E 000BEF1F 000BEF20 000BEF21 000BEF22 000BEF23 000BEF24 000BEF26 000BEF27 000BEF28 000BEF29 000BEF2A 000BEF2B 000BEF2C 000BEF2D 000BEF2E 000BEF2F 000C334F 000CDEC9 000DDD67 000DDD68 000DDD69 000EA29C 000F494C 00106252 0010C6FB 02012D14 02014C9F 02014FCC 020188CD 0401AEA4 0401B935 0401CDAF 0401CDB6 0401E112 04026B0B 0402830C 0402830D 0402830E 0402830F 04028310 04028311 04028312 04028313 04028314 04028315 04028316 04028317 04028318 04028319 0402831A 0402831B 0402831C 0402831D 0402831E 0402831F 04028320 04028321 04028322 04028323 04028324 04028325 04028326 04028327 04028328 04028329 0402832A 0402832B 0402832C 0402832D 0402832E 0402832F 04028330 04028433 04028434 04028435 04028436 04028437 04028438 04028439 0402843A 0402843B 0402843C 0402843D 0402843E 0402843F 04028440 04028441 04028442 04028443 04028444 04028445 04028446 04028447 04028448 04028449 0402844A 0402844B 0402844C 0402844D 0402844E 0402844F 04028450 04028451 04028452 04028453 04028454 04028455 04028456 04028457 04028458 04028459 0402C47C 0402C47D 0402C47E 0403C337

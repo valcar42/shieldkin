@@ -1,0 +1,12 @@
+[package]
+name = "sk-papyrus"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "ShieldKin's Papyrus runtime (docs/design/world-model.md): the server's VM and quest model, shared by the live server and the model gym so both run the same code"
+publish = false
+
+[dependencies]
+sk-sim = { path = "../sk-sim" }
+# (r708) the world cache's content and source hashes (worldcache.rs): already in the lock through sk-sim
+xxhash-rust = { version = "0.8", features = ["xxh3"] }

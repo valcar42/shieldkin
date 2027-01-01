@@ -1,0 +1,44 @@
+[package]
+name = "shieldkin-server"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Shield-Kin session + relay server (Rust port; the protocol stays in net/include/sk/net/Protocol.h)"
+publish = false
+
+# No third-party crates: the protocol and ENet come from the C++ build (net/c/sknet_c.h).
+[dependencies]
+miniz_oxide = "0.9.1"
+# (r684) the content key of the seed saves' layouts (savefile.rs `memo_get_or`): already in the lock through sk-sim
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+# the deterministic world sim (replication.md): the same crate the plugin links
+sk-sim = { path = "sk-sim" }
+# the Papyrus runtime (shared with the model gym)
+sk-papyrus = { path = "sk-papyrus" }
+
+# One workspace, one Cargo.lock: the server and the deterministic sim (sk-sim, also built into the SKSE plugin
+# as a Windows library for local prediction) always build from the same locked versions (docs/design/replication.md §1e).
+[workspace]
+members = [".", "sk-sim", "sk-papyrus", "sk-gym", "sk-train"]
+
+[profile.release]
+debug = 1
+
+# The real-data replay tests (tests/*.rs that play the catalogue: mq106_mound, mq206_vision, the mq_legs_*, ...), the proof's lib_all and
+# papyrus, and the hook's real-data line: `cargo test --profile replay` (alias `cargo replay`, .cargo/config.toml). Optimised, with the
+# two checks the default test profile (dev) gives kept on: debug assertions (`debug_assert!`, std's debug precondition checks) and
+# integer overflow checks. mq-run round 165 (docs/design/mq-run.md); tools/test/test_replay_profile.py keeps both checks on.
+# (r709, out/reports/r709/profile.md) opt-level 2 + incremental (so 256 codegen units; thin-local LTO kept): after a one-file server
+# edit only the lib's changed units are rebuilt, and every bin and test crate that does not inline the changed code is relinked from
+# its cache (~1 s each instead of 10-70 s at -O3). The proof's whole replay set (92 test crates, the lib's and sk-papyrus's unit-test
+# harnesses, the 10 bins), one edit, interleaved on the Mac at load 150-250: 225-282 s wall / 1,313-1,324 s CPU before, 57-98 s /
+# 367-368 s after. Run CPU unchanged within noise (mq_legs_14_16 +4 %, story_strict +6 %; noise +-9 %); 1,022 tests, same verdicts.
+# Rejected: opt-level 1 (-38 % build, +38 % run), LTO off (-32 % build, +31 % run), O1 for our crates only (+44 % run: the hot code is
+# ours), codegen-units 256 alone (+15 % build). Cost: the incremental cache, ~5 GB more per target folder for the full set.
+[profile.replay]
+inherits = "release"
+opt-level = 2
+incremental = true
+debug-assertions = true
+overflow-checks = true
+debug = "line-tables-only"

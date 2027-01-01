@@ -1,0 +1,14 @@
+name: Feature request
+description: Something you want from Skyrim VR co-op that is not here yet
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What you want
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters to you

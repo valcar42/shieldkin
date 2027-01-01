@@ -1,0 +1,69 @@
+# Furniture behaviour graphs: state machines, transitions, each state's clip triggers (tools/re/furniture_graphs.py; round 466).
+# M <graph> <machine> start=<state> | T <graph> <machine> <from|*> <event> <to> | X <graph> <machine> <state> clip= len= <event>@<s> ... | B <base> <graph>
+# Regenerate: see the script's docstring (the archives are read on the game PC, read-only).
+M meshes/furniture/clutter/blacksmithsharpeningwheelanimating/behaviors/behavior00.hkx Behavior00 start=BlacksmithSharpeningWheelIdle.HKX
+T meshes/furniture/clutter/blacksmithsharpeningwheelanimating/behaviors/behavior00.hkx Behavior00 BlacksmithSharpeningWheelSpin.HKX BlackSmithSharpeningWheelIdle BlacksmithSharpeningWheelIdle.HKX
+T meshes/furniture/clutter/blacksmithsharpeningwheelanimating/behaviors/behavior00.hkx Behavior00 BlacksmithSharpeningWheelIdle.HKX BlackSmithSharpeningWheelSpin BlacksmithSharpeningWheelSpin.HKX
+T meshes/furniture/clutter/blacksmithsharpeningwheelanimating/behaviors/behavior00.hkx Behavior00 BlacksmithSharpeningWheelIdle.HKX IdleSharpeningWheelEnterInstant BlacksmithSharpeningWheelSpin.HKX
+T meshes/furniture/clutter/blacksmithsharpeningwheelanimating/behaviors/behavior00.hkx Behavior00 * IdleForceDefaultState BlacksmithSharpeningWheelIdle.HKX
+X meshes/furniture/clutter/blacksmithsharpeningwheelanimating/behaviors/behavior00.hkx Behavior00 BlacksmithSharpeningWheelSpin.HKX clip=meshes/furniture/clutter/blacksmithsharpeningwheelanimating/animations/blacksmithsharpeningwheelspin.hkx len=9.13333 SoundPlay.NPCHumanBladeGrindLPM@0
+X meshes/furniture/clutter/blacksmithsharpeningwheelanimating/behaviors/behavior00.hkx Behavior00 BlacksmithSharpeningWheelIdle.HKX clip=meshes/furniture/clutter/blacksmithsharpeningwheelanimating/animations/blacksmithsharpeningwheelidle.hkx len=2
+M meshes/furniture/clutter/firespitcooking/behaviors/behavior00.hkx Behavior00 start=FireSpitCookingIdle.HKX
+T meshes/furniture/clutter/firespitcooking/behaviors/behavior00.hkx Behavior00 * FireSpitCookingStir FireSpitCookingStir.HKX
+T meshes/furniture/clutter/firespitcooking/behaviors/behavior00.hkx Behavior00 * FireSpitCookingIdle FireSpitCookingIdle.HKX
+T meshes/furniture/clutter/firespitcooking/behaviors/behavior00.hkx Behavior00 * FireSpitCookingSpin FireSpitCookingSpin.HKX
+T meshes/furniture/clutter/firespitcooking/behaviors/behavior00.hkx Behavior00 * IdleForceDefaultState FireSpitCookingIdle.HKX
+X meshes/furniture/clutter/firespitcooking/behaviors/behavior00.hkx Behavior00 FireSpitCookingSpin.HKX clip=meshes/furniture/clutter/firespitcooking/animations/firespitcookingspin.hkx len=5
+X meshes/furniture/clutter/firespitcooking/behaviors/behavior00.hkx Behavior00 FireSpitCookingIdle.HKX clip=meshes/furniture/clutter/firespitcooking/animations/firespitcookingidle.hkx len=2.5
+X meshes/furniture/clutter/firespitcooking/behaviors/behavior00.hkx Behavior00 FireSpitCookingStir.HKX clip=meshes/furniture/clutter/firespitcooking/animations/firespitcookingstir.hkx len=5
+M meshes/furniture/clutter/leveranimating/behaviors/leverpushbehavior.hkx LeverPushBehavior start=LeverPushIdle
+T meshes/furniture/clutter/leveranimating/behaviors/leverpushbehavior.hkx LeverPushBehavior LeverPushIdle LeverPushStart LeverPush
+T meshes/furniture/clutter/leveranimating/behaviors/leverpushbehavior.hkx LeverPushBehavior LeverPushIdle Lever_PlayerPush LeverPushPlayer
+T meshes/furniture/clutter/leveranimating/behaviors/leverpushbehavior.hkx LeverPushBehavior * LeverPushReset LeverPushIdle
+X meshes/furniture/clutter/leveranimating/behaviors/leverpushbehavior.hkx LeverPushBehavior LeverPushIdle clip=meshes/furniture/clutter/leveranimating/animations/leverpush.hkx len=4
+X meshes/furniture/clutter/leveranimating/behaviors/leverpushbehavior.hkx LeverPushBehavior LeverPush clip=meshes/furniture/clutter/leveranimating/animations/leverpush.hkx len=4 ObjectActivated@2.155 LeverPushReset@4
+X meshes/furniture/clutter/leveranimating/behaviors/leverpushbehavior.hkx LeverPushBehavior LeverPushPlayer clip=meshes/furniture/clutter/leveranimating/animations/leverpush.hkx len=4 ObjectActivated@2.155 LeverPushReset@4
+M meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior start=MillLogPileIdle
+T meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior MillLogPileIdle MillLogPileLoadStart MillLogLoadStart
+T meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior MillLogChuteIdle MillLogChuteCut MillLogChuteCut
+T meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior MillLogChuteIdle MillLogCutSabotage MillLogCutSabotage
+T meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior MillLogLoadStart MillLogChuteIdle MillLogChuteIdle
+T meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior MillLogChuteCut MillLogIdleReset MillLogPileIdle
+T meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior MillLogCutSabotage MillLogIdleReset MillLogPileIdle
+X meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior MillLogPileIdle clip=meshes/furniture/clutter/milllogpileanimating/animations/milllogpileidle.hkx len=0.333333
+X meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior MillLogChuteIdle clip=meshes/furniture/clutter/milllogpileanimating/animations/milllogchuteidle.hkx len=0.0333333
+X meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior MillLogLoadStart clip=meshes/furniture/clutter/milllogpileanimating/animations/milllogloadstart.hkx len=15 MillLogChuteIdle@15
+X meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior MillLogChuteCut clip=meshes/furniture/clutter/milllogpileanimating/animations/milllogchutecut.hkx len=49 MillLogIdleReset@49
+X meshes/furniture/clutter/milllogpileanimating/behaviors/milllogpile_behavior.hkx MillLogPile_Behavior MillLogCutSabotage clip=meshes/furniture/clutter/milllogpileanimating/animations/milllogcutsabotage.hkx len=39.1667 DestructionComplete@37.5667
+M meshes/furniture/clutter/woodchoppingblockanimating/behaviors/woodchoppingblockbehavior.hkx Behavior00 start=FurnAnimObjectChopIdle.hkx
+T meshes/furniture/clutter/woodchoppingblockanimating/behaviors/woodchoppingblockbehavior.hkx Behavior00 FurnAnimObjectChopIdle.hkx SlaveWoodChop FurnAnimObjectChopLoop.hkx
+T meshes/furniture/clutter/woodchoppingblockanimating/behaviors/woodchoppingblockbehavior.hkx Behavior00 FurnAnimObjectChopLoop.hkx SlaveWoodChopIdle FurnAnimObjectChopIdle.hkx
+X meshes/furniture/clutter/woodchoppingblockanimating/behaviors/woodchoppingblockbehavior.hkx Behavior00 FurnAnimObjectChopIdle.hkx clip=meshes/furniture/clutter/woodchoppingblockanimating/animations/furnanimobjectchopidle.hkx len=12.2
+X meshes/furniture/clutter/woodchoppingblockanimating/behaviors/woodchoppingblockbehavior.hkx Behavior00 FurnAnimObjectChopLoop.hkx clip=meshes/furniture/clutter/woodchoppingblockanimating/animations/furnanimobjectchoploop.hkx len=12.2
+M meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx OpenCloseBehavior start=State01
+M meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx Behavior00 start=State00
+T meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx Behavior00 State02 Reset State00
+T meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx Behavior00 State00 Open State02
+M meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx Behavior01 start=Closed
+T meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx Behavior01 Open Opening Opened
+T meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx Behavior01 Closed Open Open
+T meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx Behavior01 Opened Reset Closed
+X meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx Behavior01 Open clip=meshes/furniture/dragonfurniture/imptowerwallcollapse/animations/open.hkx len=3 Begin@0 Done@3 Opening@3
+X meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx Behavior01 Closed clip=meshes/furniture/dragonfurniture/imptowerwallcollapse/animations/open.hkx len=3
+X meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx Behavior01 Opened clip=meshes/furniture/dragonfurniture/imptowerwallcollapse/animations/open.hkx len=3
+M meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 start=BreathingState
+T meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 BreathingState ThrashOnce ThrashShortState
+T meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 BreathingState Thrash2Once ThrashShort2State
+T meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 ThrashShortState End BreathingState
+T meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 ThrashShort2State End BreathingState
+T meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 * Alerted AlertedState
+T meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 * IdleBase IdleBaseState
+T meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 * Breathing BreathingState
+T meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 * IdleWebThrashShort ThrashShortState
+T meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 * IdleWebThrashShort2 ThrashShort2State
+T meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 * Exit ExitState
+T meshes/furniture/furniturebehaviors/behaviors/web/webbehavior.hkx Behavior00 * Unalerted UnalertedState
+M meshes/furniture/shackle/behaviors/behavior00.hkx ShackleBehavior start=Closed
+T meshes/furniture/shackle/behaviors/behavior00.hkx ShackleBehavior * ShackleOpen Open
+T meshes/furniture/shackle/behaviors/behavior00.hkx ShackleBehavior * ShackleClose Close
+B 0006CF46 meshes/furniture/dragonfurniture/imptowerwallcollapse/behaviors/behavior00.hkx

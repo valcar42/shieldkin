@@ -1,0 +1,18 @@
+{
+  "name": "Hunter's Camp",
+  "note": "A single tent, a cooking fire with a pot, a drying rack and firewood: a small lived-in site. Vanilla Skyrim.esm base objects.",
+  "max_slope": 25,
+  "radius": 450,
+  "pieces": [
+    { "base": "000800DC", "x":    0, "y":  240, "yaw":   0 },
+    { "base": "00094AC6", "x":  -60, "y":  250, "z": 4, "yaw": 90 },
+    { "base": "00035F4B", "x":    0, "y": -120 },
+    { "base": "00068ADB", "x":    0, "y": -120 },
+    { "base": "001010B3", "x":    0, "y": -120, "z": 0 },
+    { "base": "000AF8BA", "x":    0, "y": -120, "z": 70 },
+    { "base": "000B9BEA", "x":  300, "y":   40, "yaw": 280 },
+    { "base": "000185B5", "x": -260, "y": -60, "yaw": 20 },
+    { "base": "0002F590", "x": -230, "y": -230, "yaw": 300 },
+    { "base": "0009151C", "x":  140, "y":  120, "z": 0 }
+  ]
+}

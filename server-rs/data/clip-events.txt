@@ -1,0 +1,7 @@
+# The graph events an idle's clip sends while it plays (tools/re/clip_events.py; mq-run round 251).
+# I <idle> <edid> event=<anim event> graph=<hkx> clip=<hkx> len=<s> speed=<x> <event>@<s from the idle's start> ...
+# Regenerate: see the script's docstring (the Animations archive is read on the game PC, read-only).
+I 00074EC5 IdleHeadChop event=IdleExecutionerChop graph=meshes/actors/character/behaviors/mt_behavior.hkx clip=meshes/actors/character/animations/aoexecutioneechop.hkx len=20 speed=1 Decapitate@11.839 KillActor@16.606
+I 00106AE7 IdleExecutionerAlduinReactionDeath event=IdleExecutionerAlduinReactionDeath graph=meshes/actors/character/behaviors/mt_behavior.hkx clip=meshes/actors/character/animations/aoexecutioneealduinreaction.hkx len=11.6667 speed=1 PlayImod@1.589 IdleFurnitureExit@10.6667
+I 00107A96 Dragon_AlduinTowerSmashBite event=PerchTowerAttackSmashBite graph=meshes/actors/dragon/behaviors/dragonbehavior.hkx clip=meshes/actors/dragon/animations/special_alduintowersmashbite.hkx len=2 speed=1 Open@0.4 End_Tower_Smash@1.998 to_Perch_Idle@1.998
+I 00107B9B DragonSmashBite event=PerchTowerAttackSmashBite graph=meshes/actors/dragon/behaviors/dragonbehavior.hkx clip=meshes/actors/dragon/animations/special_alduintowersmashbite.hkx len=2 speed=1 Open@0.4 End_Tower_Smash@1.998 to_Perch_Idle@1.998

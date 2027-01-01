@@ -1,0 +1,23 @@
+[package]
+name = "sk-sim"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "ShieldKin's deterministic world simulation: one crate for the server, the SKSE plugin's local prediction, the training sim and the model gym (docs/design/replication.md)"
+publish = false
+build = "build.rs"
+
+[lib]
+# rlib for the server and tools; staticlib for the SKSE plugin (x86_64-pc-windows-msvc, linked through the C ABI in ffi.rs).
+crate-type = ["rlib", "staticlib"]
+
+[dependencies]
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+# Model physics (replication.md §1b): enhanced-determinism = bit-identical across platforms (single thread, no SIMD,
+# its own libm). Never enable parallel or simd-* features here.
+rapier3d = { version = "0.36", default-features = false, features = ["dim3", "f32", "std", "enhanced-determinism"] }
+# the cell collision cache (tools/nav/geometry.py writes .npz; miniz_oxide is already the server's)
+miniz_oxide = "0.9.1"
+
+[build-dependencies]
+xxhash-rust = { version = "0.8", features = ["xxh3"] }

@@ -1,0 +1,19 @@
+# Every place the server defers to a game (key | class | reason). Guarded by server-rs/tests/game_deference.rs: each row has a
+# `// defers-to-game: <key>` marker in the source, each marker a row, and the row count only goes down. Classes: host-runs-it,
+# owner-report-adopted, game-run-actor, client-computed-number, legit-input (a player's own input: legitimate, listed for completeness).
+# Audit: out/reports/server-deference-audit-1208.md (round 496).
+# (r966) Off by default, only with their off-switch at 0: a host's captured gift (SK_GRANTS_SERVER_ONLY), a host's [Party] ini (SK_PARTY_SETTINGS_SERVER). (r973) A game's
+# fight start, stop, spawn (SK_FIGHT_REQUEST) and kill (SK_FIGHT_KILL_REQUEST): a --gym-fixture server's tests only. A foe only one game has:
+# adopted with SK_FOE_ADOPT=1 only. (r976) The party's time and sky: the host's time scale (SK_CLOCK_SCALE_SERVER), its day as the clock's start
+# (SK_CLOCK_OWN_CALENDAR), an engine fast travel's hours (SK_CLOCK_TRAVEL_SERVER; also with --no-party-travel), one game's weather
+# (SK_SERVER_WEATHER). Delete each with its switch once it is proven in game.
+# (r984) A game's word on what an NPC did to a door, lock or lever is refused always; one with no cause (a script's, a save's), with SK_WORLD_STRICT=0 only.
+main::spawn::game-spawned-actor | game-run-actor | an actor a game's code announces (NetId): (r984) refused on a player's server; taken only on a gym's (--gym-fixture), with --grudges, or from the DM's seat (Dm.cpp, Grudges.cpp); the server should create those too
+main::quest_stage::story-choice-ballot | legit-input | a player's story choice (Hadvar/Ralof) is their own ballot in the party vote
+main::mod_event::item-gave | legit-input | (r984) a member puts a quest item the party carries in a pocket: the player's own act (the Thieves Guild's ring; no Act 1 quest has one); the server judges it (the party holds it, the member stands at the holder, once) and runs its events
+main::mod_event::player-seat | legit-input | the player's own furniture (sit/stand) is the story's record of the player
+main::mod_event::player-input | legit-input | the player's own cast/skill-up and sim input (move/attack/block), and (r984) the player's own hand on a door, lock or lever (cause p); an NPC's is refused
+main::mod_event::door-follow | legit-input | the player went through the story's door: their own action
+main::on_hit::blow-starts-fight | legit-input | the player's own blow on a party foe no fight of the server's has yet starts the server's fight with it (r984: no game runs the NPC)
+legreplay::live::owner-place | owner-report-adopted | the replay feeds the story model actor places from recorded owner reports (bodies/live), as main.rs does
+legreplay::apply::died-input | owner-report-adopted | the replay applies a recorded Input::Died (a game's death report) that a real game cannot send as truth

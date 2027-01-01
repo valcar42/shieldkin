@@ -1,0 +1,23 @@
+{
+  "name": "Bandit Camp",
+  "note": "Vanilla Skyrim.esm base objects, relative to the kit origin (x right, y forward, z above the ground, yaw degrees). Two tents flank a fire pit with bedrolls; a supply corner behind it.",
+  "max_slope": 30,
+  "radius": 650,
+  "pieces": [
+    { "base": "000800DE", "x":    0, "y":  250, "yaw":   0 },
+    { "base": "000800E2", "x": -420, "y":   60, "yaw":  70 },
+    { "base": "000800E2", "x":  420, "y":   60, "yaw": -70 },
+    { "base": "00035F4B", "x":    0, "y": -150 },
+    { "base": "00068ADB", "x":    0, "y": -150 },
+    { "base": "000AF8BA", "x":    0, "y": -150, "z": 70 },
+    { "base": "00094AC6", "x": -190, "y": -230, "yaw": 100 },
+    { "base": "00094AC6", "x":  190, "y": -230, "yaw": -100 },
+    { "base": "00094AC6", "x":    0, "y": -400, "yaw": 180 },
+    { "base": "0002F590", "x":  260, "y": -330, "yaw": 20 },
+    { "base": "000185B6", "x": -300, "y": -330, "yaw": 340 },
+    { "base": "000DAE80", "x": -330, "y":  330, "yaw": 15 },
+    { "base": "000DAE82", "x": -250, "y":  400, "yaw": 340 },
+    { "base": "0010C0E3", "x":  330, "y":  330 },
+    { "base": "0009151C", "x":  120, "y":   30, "z": 0 }
+  ]
+}
